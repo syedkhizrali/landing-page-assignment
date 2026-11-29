@@ -1,0 +1,49 @@
+body{
+    margin: 0;
+}
+div.header-section{
+    padding-left: 128px;
+    padding-right: 128px;
+    padding-bottom: 128px;
+    background-color: #1F2937;
+    font-family: 'Roboto', sans-serif;
+    color: white;
+    .header-line{
+        display: flex;
+        flex-direction: row;
+        align-items: baseline;
+        justify-content: space-around;
+        
+    }
+    .hlinks{
+        display: flex;
+        flex-direction: row;
+        align-items: baseline;
+    }
+    #hlink2{
+        margin-left: 32px;
+        margin-right: 32px;
+    }
+    .logo{
+    flex: 2;
+    font-weight: 700;
+    font-size: 24px;
+    color: #F9FAF8;
+    }
+    .header{
+        display: flex;
+        .hero-main{
+            color: #F9FAF8;
+            font-size: 48px;
+            font-weight: 900;
+        }
+        .hero-secondary{
+            color: #E5E7EB;
+            font-size: 18px;
+        }
+        .signup-part{
+            display: flex;
+            flex-direction: column;
+        }
+    }
+}
