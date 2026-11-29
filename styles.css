@@ -88,7 +88,7 @@ div.header-section{
         justify-content: center;
         font-family: 'Roboto', sans-serif;
         margin-top: 16px;
-        margin-bottom: 150px;
+        margin-bottom: 0px;
         .random-info{
             font-size: 36px;
             font-weight: 900;
@@ -124,7 +124,29 @@ div.header-section{
         }
         }
     }
-    .div.quote{
-        background-color: lightslategray;
-
+    .quote{
+        font-family: 'Roboto', sans-serif;
+        background-color: #00000015;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding-top: 100px;
+        padding-bottom: 100px;
+        padding-left: 300px;
+        padding-right: 300px;
+        .quote-text{
+            color: #1F2937;
+            font-style: italic;
+            font-size: 36px;
+            font-weight: 300;
+            margin-bottom: 8px;
+        }
+        .quote-author{
+            color: black;
+            font-size: 24px;
+            font-weight: 900;
+            text-align: end;
+            margin-top: 0px;
+        }
     }
